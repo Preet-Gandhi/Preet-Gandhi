@@ -6,12 +6,6 @@ My interests include trustworthy AI/ML, quantum technologies, computer architect
 
 ## Projects
 
-### [TerraForge](https://github.com/Preet-Gandhi/TerraForge---Deep-Learning-for-Satellite-Image-Super-Resolution)
-
-Deep-learning approaches to Sentinel-2 satellite-image super-resolution, with attention to spectral and geospatial consistency.
-
-Satellite image super-resolution · [Source code](https://github.com/Preet-Gandhi/TerraForge---Deep-Learning-for-Satellite-Image-Super-Resolution)
-
 ### [ACE](https://github.com/Preet-Gandhi/ACE---AMR-Collision-Avoidance-Efficiency_SIH_2026)
 
 Multi-agent AMR simulation with auction-based task assignment, A* routing, time-indexed reservations, collision detection, and deadlock recovery.
